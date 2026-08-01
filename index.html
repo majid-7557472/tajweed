@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" id="htmlRoot">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tajweed &mdash; Learn Quranic Pronunciation</title>
+
+<!-- Fonts: Amiri for Arabic/display, Noto Nastaliq Urdu for Urdu, Inter for UI -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Noto+Nastaliq+Urdu:wght@400;600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ HEADER / NAV ============ -->
+<header class="site-header">
+  <div class="header-inner">
+    <div class="logo">
+      <svg class="logo-mark" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M24 4 L27.5 17.5 L41 17.5 L30 25.8 L34 39 L24 30.8 L14 39 L18 25.8 L7 17.5 L20.5 17.5 Z" fill="currentColor"/>
+      </svg>
+      <span data-i18n="siteName">Tajweed</span>
+    </div>
+
+    <nav class="main-nav" id="mainNav">
+      <button class="nav-btn active" data-page="home" data-i18n="navHome">Home</button>
+      <button class="nav-btn" data-page="letters" data-i18n="navLetters">Letters</button>
+      <button class="nav-btn" data-page="rules" data-i18n="navRules">Rules</button>
+      <button class="nav-btn" data-page="quran" data-i18n="navQuran">Qur'an</button>
+      <button class="nav-btn" data-page="readquran" data-i18n="navReadQuran">Read Qur'an (PDF)</button>
+      <button class="nav-btn" data-page="benefits" data-i18n="navBenefits">Benefits</button>
+      <button class="nav-btn" data-page="quiz" data-i18n="navQuiz">Quiz</button>
+    </nav>
+
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="ur">اردو</button>
+        <button class="lang-btn" data-lang="ar">عربي</button>
+      </div>
+      <button class="back-btn" id="globalBackBtn" aria-label="Back" style="display:none">
+        <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M20 11H7.8l4.6-4.6L11 5l-7 7 7 7 1.4-1.4L7.8 13H20Z"/></svg>
+      </button>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        <svg viewBox="0 0 24 24" width="20" height="20" id="themeIcon"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.389 5.389 0 0 1-4.4 2.26 5.403 5.403 0 0 1-3.14-9.8c-.44-.06-.9-.1-1.36-.1Z"/></svg>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HOME PAGE ============ -->
+<main id="page-home" class="page active">
+
+  <section class="hero">
+    <div class="hero-pattern" aria-hidden="true"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow" data-i18n="heroEyebrow">اقْرَأْ &mdash; Read, and Read Correctly</p>
+      <h1 class="hero-title" data-i18n="heroTitle">Learn to Recite the Qur'an the Way It Was Revealed</h1>
+      <p class="hero-sub" data-i18n="heroSub">Tajweed is the science of pronouncing every Arabic letter from its correct point of articulation, with its correct rules. This is a simple, beginner-friendly place to learn it &mdash; in English, Urdu, or Arabic.</p>
+      <div class="hero-actions">
+        <button class="btn btn-primary" data-goto="letters" data-i18n="heroCta">Start Learning</button>
+        <button class="btn btn-ghost" data-goto="rules" data-i18n="heroCtaSecondary">Explore the Rules</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="divider" aria-hidden="true">
+    <svg viewBox="0 0 100 20" preserveAspectRatio="none"><use href="#rosette-row"/></svg>
+  </section>
+
+  <section class="section why-section">
+    <h2 class="section-title" data-i18n="whyTitle">Why Tajweed Matters</h2>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon">📖</div>
+        <h3 data-i18n="why1Title">Meaning Can Change</h3>
+        <p data-i18n="why1Body">A single mispronounced letter in the Qur'an can shift the meaning of a word entirely. Tajweed protects the text from being altered through the tongue.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🕌</div>
+        <h3 data-i18n="why2Title">A Preserved Tradition</h3>
+        <p data-i18n="why2Body">The Qur'an has been recited letter-for-letter, generation after generation, since it was revealed. Tajweed is how that chain of correct recitation continues.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🎯</div>
+        <h3 data-i18n="why3Title">A Command, Not a Suggestion</h3>
+        <p data-i18n="why3Body">Allah says in the Qur'an: "and recite the Qur'an with measured recitation" (73:4). Reciting beautifully and correctly is part of honoring the revelation itself.</p>
+      </div>
+    </div>
+
+    <div class="downside-box">
+      <h3 data-i18n="downsideTitle">What Happens Without Tajweed?</h3>
+      <ul class="downside-list">
+        <li data-i18n="downside1">Letters get blurred together, so words start to sound like other words.</li>
+        <li data-i18n="downside2">The rhythm and stretching (madd) of the recitation is lost.</li>
+        <li data-i18n="downside3">Meaning can shift by accident &mdash; sometimes seriously.</li>
+        <li data-i18n="downside4">The reciter misses out on the extra reward promised for careful, correct recitation.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section cta-section">
+    <h2 data-i18n="ctaTitle">Ready to begin?</h2>
+    <p data-i18n="ctaBody">Start with the letters, move on to the rules, and practice with the quiz. A little every day is enough.</p>
+    <button class="btn btn-primary" data-goto="letters" data-i18n="heroCta">Start Learning</button>
+  </section>
+</main>
+
+<!-- ============ MAKHARIJ & LETTERS PAGE ============ -->
+<main id="page-letters" class="page">
+  <section class="section page-head">
+    <h1 data-i18n="lettersTitle">Makharij &amp; The Arabic Letters</h1>
+    <p data-i18n="lettersSub">Every letter is produced from one exact point (makhraj) in five regions of the mouth and throat. Explore each region below, then open any letter to hear it and see roughly where it is articulated.</p>
+  </section>
+
+  <!-- 5 Makharij regions, mirrors the classical Halq / Lisan / Shafatan / Khaishum / Jawf breakdown -->
+  <section class="section" style="padding-top:0">
+    <div class="region-grid" id="regionGrid"><!-- filled by JS --></div>
+  </section>
+
+  <section class="section page-head" style="padding-bottom:0">
+    <h2 class="section-title" data-i18n="lettersGridTitle">All 29 Letters</h2>
+    <div class="search-bar">
+      <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 1 0-.7.7l.27.28v.79l5 5L20.49 19l-5-5Zm-6 0A4.5 4.5 0 1 1 14 9.5 4.5 4.5 0 0 1 9.5 14Z"/></svg>
+      <input type="text" id="letterSearch" data-i18n-placeholder="lettersSearchPh" placeholder="Search a letter, sound, or name...">
+    </div>
+    <div class="region-filters" id="regionFilters"><!-- filled by JS --></div>
+  </section>
+
+  <section class="section">
+    <div class="letters-grid" id="lettersGrid"><!-- filled by JS --></div>
+  </section>
+</main>
+
+<!-- ============ RULES / LESSONS PAGE ============ -->
+<main id="page-rules" class="page">
+  <section class="section page-head">
+    <h1 data-i18n="rulesTitle">Rules of Tajweed &mdash; Lesson by Lesson</h1>
+    <p data-i18n="rulesSub">Twelve short lessons covering Noon Sakin &amp; Tanween, Meem Sakin, Madd, Qalqalah and Ghunnah. Tap a lesson to open it.</p>
+  </section>
+
+  <!-- Lesson list (hidden once a lesson is open) -->
+  <section class="section" id="lessonListWrap" style="padding-top:0">
+    <div class="lesson-list" id="lessonList"><!-- filled by JS --></div>
+  </section>
+
+  <!-- Single lesson detail view (hidden until a lesson is opened) -->
+  <section class="section lesson-detail-wrap" id="lessonDetailWrap" style="display:none">
+    <button class="back-link" id="backToLessons">
+      <svg viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M20 11H7.8l4.6-4.6L11 5l-7 7 7 7 1.4-1.4L7.8 13H20Z"/></svg>
+      <span data-i18n="backToLessons">All Lessons</span>
+    </button>
+    <div id="lessonDetail"><!-- filled by JS --></div>
+  </section>
+</main>
+
+<!-- ============ QUR'AN PAGE ============ -->
+<!-- Live text + real recitation audio pulled from the free alquran.cloud API at runtime.
+     Needs an internet connection in the visitor's browser (my sandbox can't reach it to
+     pre-test it, but the endpoints are the standard, long-stable alquran.cloud v1 API). -->
+<main id="page-quran" class="page">
+  <section class="section page-head">
+    <h1 data-i18n="quranTitle">Read &amp; Listen to the Qur'an</h1>
+    <p data-i18n="quranSub">Every Surah, with real recitation audio (Sheikh Mishary Alafasy) for every verse — practice the makharij and rules you just learned on the real thing.</p>
+    <div class="search-bar">
+      <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 1 0-.7.7l.27.28v.79l5 5L20.49 19l-5-5Zm-6 0A4.5 4.5 0 1 1 14 9.5 4.5 4.5 0 0 1 9.5 14Z"/></svg>
+      <input type="text" id="surahSearch" data-i18n-placeholder="quranSearchPh" placeholder="Search a Surah by name or number...">
+    </div>
+  </section>
+
+  <section class="section" id="surahListWrap" style="padding-top:0">
+    <div id="surahStatus" class="quran-status"></div>
+    <div class="surah-grid" id="surahGrid"><!-- filled by JS --></div>
+  </section>
+
+  <section class="section" id="surahDetailWrap" style="display:none">
+    <button class="back-link" id="backToSurahs">
+      <svg viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M20 11H7.8l4.6-4.6L11 5l-7 7 7 7 1.4-1.4L7.8 13H20Z"/></svg>
+      <span data-i18n="backToSurahs">All Surahs</span>
+    </button>
+    <div id="surahDetailHeader"></div>
+    <div id="surahStatus2" class="quran-status"></div>
+    <div id="ayahList" class="ayah-list"></div>
+  </section>
+</main>
+
+<!-- ============ READ QUR'AN (PDF MUSHAF) PAGE ============ -->
+<!-- Links straight to verified, freely-shared Mushaf PDFs (16-line and 15-line
+     sets, Juz by Juz). These are hosted by their original publishers, not this
+     site — the visitor's own browser opens/downloads them, same as the live
+     Qur'an audio above needs a connection at that moment, then works fully
+     offline once saved. -->
+<main id="page-readquran" class="page">
+  <section class="section page-head">
+    <h1 data-i18n="readQuranTitle">Read Qur'an — Full Mushaf (PDF)</h1>
+    <p data-i18n="readQuranSub">The complete Qur'an, Juz by Juz (Para 1–30), in the classic printed mushaf layout.</p>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <p class="layout-toggle-label" data-i18n="readQuranPickLayout">Choose a layout:</p>
+    <div class="layout-toggle" id="readQuranLayoutToggle"><!-- filled by JS --></div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="juz-grid" id="juzPdfGrid"><!-- filled by JS --></div>
+  </section>
+
+  <section class="section" id="juzPdfFull"><!-- filled by JS --></section>
+
+  <section class="section">
+    <p class="readquran-note" data-i18n="readQuranNote">These PDFs are hosted by their original publishers, not by this site.</p>
+  </section>
+</main>
+
+<!-- ============ BENEFITS PAGE ============ -->
+<main id="page-benefits" class="page">
+  <section class="section page-head">
+    <h1 data-i18n="benefitsTitle">Benefits of Learning Tajweed</h1>
+    <p data-i18n="benefitsSub">A short reminder of why this effort is worth it.</p>
+  </section>
+
+  <section class="section">
+    <div class="benefits-list" id="benefitsList"><!-- filled by JS --></div>
+
+    <div class="hadith-box">
+      <p class="hadith-arabic">الْمَاهِرُ بِالْقُرْآنِ مَعَ السَّفَرَةِ الْكِرَامِ الْبَرَرَةِ، وَالَّذِي يَقْرَأُ الْقُرْآنَ وَيَتَتَعْتَعُ فِيهِ وَهُوَ عَلَيْهِ شَاقٌّ لَهُ أَجْرَانِ</p>
+      <p class="hadith-translation" data-i18n="hadith1">"The one who is skilled in the Qur'an is with the noble, righteous angels, and the one who recites the Qur'an while finding it difficult, struggling with it, will have a double reward." (Bukhari &amp; Muslim)</p>
+    </div>
+  </section>
+</main>
+
+<!-- ============ QUIZ PAGE ============ -->
+<main id="page-quiz" class="page">
+  <section class="section page-head">
+    <h1 data-i18n="quizTitle">Practice Quiz</h1>
+    <p data-i18n="quizSub">Test what you've learned. Your score won't be saved anywhere &mdash; just for you.</p>
+  </section>
+  <section class="section">
+    <div id="quizContainer" class="quiz-container"><!-- filled by JS --></div>
+  </section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="footer-pattern" aria-hidden="true"></div>
+  <p data-i18n="footerText">Built to help every believer recite the Qur'an with care.</p>
+  <p class="footer-note" data-i18n="footerNote">Audio uses your browser's built-in speech engine for approximate pronunciation. For certified recitation, please learn directly with a qualified teacher (ustadh/ustadha).</p>
+
+  <div class="footer-contact">
+    <p class="footer-contact-label" data-i18n="contactLabel">Questions or feedback? Get in touch:</p>
+    <div class="footer-contact-links">
+      <a href="tel:+923067557472" class="contact-chip">
+        <svg viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.5 21 3 13.5 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1l-2.3 2.2Z"/></svg>
+        <span>0306 7557472</span>
+      </a>
+      <a href="https://wa.me/923067557472" target="_blank" rel="noopener" class="contact-chip">
+        <svg viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm0 2a8 8 0 0 1 6.9 12.1l-.3.5.7 2.6-2.7-.7-.5.3A8 8 0 1 1 12 4Zm-3.2 3.9c-.2 0-.5 0-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.8 2.8 4.4 3.8 2.2.9 2.6.7 3.1.6.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.4-.3-.1-1.6-.8-1.9-.9-.3-.1-.4-.1-.6.1-.2.3-.7.9-.8 1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.5-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.6-1.5-.8-2-.2-.5-.4-.4-.6-.4Z"/></svg>
+        <span>WhatsApp</span>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<!-- Reusable SVG defs (rosette divider) -->
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <g id="rosette-row">
+      <path d="M10 4 L11.2 8 L15 8 L11.8 10.4 L13 14 L10 11.6 L7 14 L8.2 10.4 L5 8 L8.8 8 Z" fill="currentColor"/>
+      <path d="M50 4 L51.2 8 L55 8 L51.8 10.4 L53 14 L50 11.6 L47 14 L48.2 10.4 L45 8 L48.8 8 Z" fill="currentColor"/>
+      <path d="M90 4 L91.2 8 L95 8 L91.8 10.4 L93 14 L90 11.6 L87 14 L88.2 10.4 L85 8 L88.8 8 Z" fill="currentColor"/>
+      <line x1="0" y1="9" x2="100" y2="9" stroke="currentColor" stroke-width="0.3" opacity="0.5"/>
+    </g>
+  </defs>
+</svg>
+
+<!-- PDF viewer modal: lets a Juz PDF be previewed inline instead of only downloading -->
+<div class="pdf-modal" id="pdfModal" aria-hidden="true">
+  <div class="pdf-modal-inner">
+    <div class="pdf-modal-bar">
+      <span id="pdfModalTitle"></span>
+      <div class="pdf-modal-actions">
+        <a id="pdfModalDownload" class="btn btn-primary" download target="_blank" rel="noopener" data-i18n="readQuranDownload">Save</a>
+        <button type="button" id="pdfModalClose" class="pdf-modal-close" aria-label="Close">&times;</button>
+      </div>
+    </div>
+    <iframe id="pdfModalFrame" src="" title="PDF preview" loading="lazy"></iframe>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

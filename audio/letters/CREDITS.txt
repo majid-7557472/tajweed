@@ -1,0 +1,46 @@
+Arabic letter pronunciation audio (29 files, ~324 KB total)
+
+Source: "belajar-ngaji" by awahids
+https://github.com/awahids/belajar-ngaji
+License: MIT
+
+These files were downloaded once and are bundled directly with this
+website so every "Listen" button on the Makharij & Letters page works
+fully offline — no internet connection needed for the letters.
+
+Filename -> Letter:
+alif.mp3    -> ا  (Alif)
+hamzah.mp3  -> ء  (Hamza)
+ba.mp3      -> ب  (Ba)
+ta.mp3      -> ت  (Ta, light)
+tsa.mp3     -> ث  (Tha)
+jim.mp3     -> ج  (Jeem)
+ha_heavy.mp3-> ح  (Ha, heavy)
+kho.mp3     -> خ  (Kha)
+dal.mp3     -> د  (Dal)
+dzal.mp3    -> ذ  (Dhal)
+ro.mp3      -> ر  (Ra)
+zay.mp3     -> ز  (Zay)
+sin.mp3     -> س  (Seen)
+syin.mp3    -> ش  (Sheen)
+shod.mp3    -> ص  (Sad, heavy)
+dhod.mp3    -> ض  (Dad, heavy)
+tho.mp3     -> ط  (Ta, heavy)
+dhzo.mp3    -> ظ  (Dha, heavy)
+ain.mp3     -> ع  (Ain)
+ghoin.mp3   -> غ  (Ghain)
+fa.mp3      -> ف  (Fa)
+qof.mp3     -> ق  (Qaf)
+kaf.mp3     -> ك  (Kaf)
+lam.mp3     -> ل  (Lam)
+mim.mp3     -> م  (Meem)
+nun.mp3     -> ن  (Noon)
+ha_light.mp3-> ه  (Ha, light)
+waw.mp3     -> و  (Waw)
+ya.mp3      -> ي  (Ya)
+
+Note on the Qur'an page's audio: that audio (Sheikh Mishary Alafasy,
+full Qur'an, tens of thousands of files, several GB) is streamed live
+from the free alquran.cloud / cdn.islamic.network service and is NOT
+bundled in this folder — it is too large to ship inside a normal
+website download and requires an internet connection to play.
