@@ -2032,11 +2032,22 @@ applyReaderFontScale();
    Uses the browser's built-in Islamic (Umm al-Qura) calendar support via Intl,
    so no external date-conversion library or network call is needed — it's
    simply recomputed from the real current date every time the page/language
-   is (re)rendered, so it's always accurate for "today" whenever it's opened. */
+   is (re)rendered, so it's always accurate for "today" whenever it's opened.
+
+   NOTE on accuracy: Umm al-Qura is a *calculated* calendar and can differ by
+   a day (occasionally two) from the date announced by Pakistan's Ruet-e-Hilal
+   Committee, since the committee's date depends on actual moon sighting and
+   can't be computed by any algorithm in advance. HIJRI_OFFSET_DAYS below is a
+   manual correction: whenever you notice the shown Hijri date doesn't match
+   the committee's announced date, change this number (e.g. -1 to show one
+   day earlier, +1 for one day later) and it will apply automatically to
+   every day going forward until you adjust it again at the next month. */
+const HIJRI_OFFSET_DAYS = -1;
 function renderDateWidget(){
   const el = document.getElementById('dateWidget');
   if(!el) return;
   const now = new Date();
+  const hijriBase = new Date(now.getTime() + HIJRI_OFFSET_DAYS*86400000);
   const locale = currentLang==='ar' ? 'ar-SA' : currentLang==='ur' ? 'ur-PK' : 'en-US';
   let gregStr, hijriStr;
   try{
@@ -2045,9 +2056,9 @@ function renderDateWidget(){
     gregStr = now.toDateString();
   }
   try{
-    hijriStr = new Intl.DateTimeFormat(locale + '-u-ca-islamic-umalqura', {year:'numeric', month:'long', day:'numeric'}).format(now);
+    hijriStr = new Intl.DateTimeFormat(locale + '-u-ca-islamic-umalqura', {year:'numeric', month:'long', day:'numeric'}).format(hijriBase);
   }catch(e){
-    try{ hijriStr = new Intl.DateTimeFormat('en-u-ca-islamic-umalqura', {year:'numeric', month:'long', day:'numeric'}).format(now); }
+    try{ hijriStr = new Intl.DateTimeFormat('en-u-ca-islamic-umalqura', {year:'numeric', month:'long', day:'numeric'}).format(hijriBase); }
     catch(e2){ hijriStr = ''; }
   }
   el.innerHTML = `
